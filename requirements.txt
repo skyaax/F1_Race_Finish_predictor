@@ -6,3 +6,6 @@ uvicorn
 scikit-learn
 joblib
 gradio
+streamlit
+matplotlib
+seaborn
