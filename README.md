@@ -226,6 +226,17 @@ Four regression models are evaluated with 5-fold cross-validation and hyperparam
 
 The final trained model is serialised to `model_f1.joblib`.
 
+### Results
+
+Mean absolute error, in finishing positions, on 140 results from 7 races in 2024:
+
+| Method | Error |
+| --- | ---: |
+| **Assume everyone finishes where they started** | **2.71** |
+| Gradient boosting (this project) | 2.99 |
+
+The model does not yet beat the starting grid. Next steps are loading the full 2024 season, checking the missing qualifying times and predicting positions gained or lost instead of the finishing position.
+
 ---
 
 ## API
